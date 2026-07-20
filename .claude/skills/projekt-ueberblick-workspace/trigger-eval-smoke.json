@@ -1,0 +1,4 @@
+[
+  {"query": "Gib mir bitte mal einen kompakten Projektüberblick über das hier — Struktur, Configs, der ganze Kontext.", "should_trigger": true},
+  {"query": "lies mal die datei user-context.md vor und sag mir was da drinsteht", "should_trigger": false}
+]

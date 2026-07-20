@@ -1,0 +1,18 @@
+[
+  {"query": "ich hab das vc_bootcamp projekt grad zum ersten mal aufgemacht — kannst du mir nen schnellen überblick geben was hier so alles drin liegt und worum's geht?", "should_trigger": true},
+  {"query": "Gib mir bitte mal einen kompakten Projektüberblick über das hier — Struktur, Configs, der ganze Kontext.", "should_trigger": true},
+  {"query": "onboarde mich mal kurz in dieses repo, ich blick noch nicht durch welche ordner wofür sind", "should_trigger": true},
+  {"query": "was liegt hier eigentlich alles rum? hätt gern ne übersicht über die wichtigsten dateien und ordner", "should_trigger": true},
+  {"query": "zeig mir mal die struktur von dem projekt und fass kurz zusammen was das überhaupt sein soll", "should_trigger": true},
+  {"query": "neuer kollege hier, kannst du mir erklären wie dieses projekt aufgebaut ist und was die einzelnen teile machen?", "should_trigger": true},
+  {"query": "ich brauch ne schnelle orientierung in diesem ordner — welche configs gibts, was steht in der claude.md, wo sind die kundenprojekte?", "should_trigger": true},
+  {"query": "mach mir mal nen überblick übers projekt, ich präsentier das gleich in der schulung und will die struktur grob erklären können", "should_trigger": true},
+  {"query": "lies mal die datei user-context.md vor und sag mir was da drinsteht", "should_trigger": false},
+  {"query": "leg im ordner clients einen neuen unterordner für 'acme gmbh' an mit eigener CLAUDE.md", "should_trigger": false},
+  {"query": "in welchem ordner soll ich laut der globalen claude.md neue plugins anlegen?", "should_trigger": false},
+  {"query": "erklär mir mal allgemein wie die ordnerstruktur von claude code plugins aussieht", "should_trigger": false},
+  {"query": "schreib ein bash-skript das mir alle .md dateien in diesem projekt rekursiv auflistet", "should_trigger": false},
+  {"query": "was bedeutet eigentlich 'vibe coding' — der begriff steht in der claude.md", "should_trigger": false},
+  {"query": "kannst du mir die projekt-überblick-skill datei zeigen die wir grad gebaut haben? ich will den SKILL.md inhalt sehen", "should_trigger": false},
+  {"query": "ich glaub irgendwo ist ne settings datei mit permissions — wo finde ich die und was steht da drin?", "should_trigger": false}
+]

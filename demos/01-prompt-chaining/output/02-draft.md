@@ -1,0 +1,9 @@
+# Was ist ein KI-Agent? — Entwurf
+
+Der Begriff "KI-Agent" taucht derzeit überall auf, doch was ihn wirklich ausmacht, bleibt oft unklar. Im Kern ist ein KI-Agent ein Software-System, das eigenständig Ziele verfolgt: Es nimmt seine Umgebung wahr, trifft Entscheidungen und führt Aktionen aus. Anders als bei einer einzelnen Frage-und-Antwort arbeitet ein Agent über mehrere Schritte hinweg selbstständig auf ein Ergebnis hin.
+
+Das "Gehirn" dieser Systeme ist heute meist ein Large Language Model (LLM). Es interpretiert die gestellte Aufgabe, zerlegt sie in Teilschritte und entscheidet, welche Aktion als Nächstes sinnvoll ist. Damit der Agent nicht auf reine Textgenerierung beschränkt bleibt, kann er externe Werkzeuge nutzen — etwa APIs, Datenbanken, Suchfunktionen, Code-Ausführung oder Dateizugriff. So überwindet er die Grenzen des Sprachmodells und wirkt konkret in reale Systeme hinein.
+
+Charakteristisch ist der sogenannte Agenten-Loop: Der Agent handelt, beobachtet das Ergebnis, bewertet es und plant den nächsten Schritt. Dieses Feedback erlaubt ihm, sich selbst zu korrigieren, bis das Ziel erreicht oder eine Abbruchbedingung erfüllt ist. Damit er über viele Schritte konsistent bleibt, greift er auf ein Gedächtnis zurück — kurzfristig auf den aktuellen Verlauf und Zwischenergebnisse, oft auch langfristig über Vektor-Datenbanken, in denen frühere Erkenntnisse gespeichert sind.
+
+Der entscheidende Unterschied zur klassischen Automatisierung liegt im Grad der Eigenständigkeit: Der Agent bestimmt den Lösungsweg selbst, statt starr vorgegebenen Regeln zu folgen. Sinnvolle Leitplanken wie Berechtigungen, Freigaben und Budgets begrenzen dabei Reichweite und Risiko. Genau hier zeigt sich auch die Abgrenzung zum reinen Chatbot: Ein Chatbot antwortet meist einmalig und generiert überwiegend Text. Ein Agent dagegen plant, handelt, prüft und passt an — und verfolgt sein Ziel über mehrere autonome Schritte hinweg.
